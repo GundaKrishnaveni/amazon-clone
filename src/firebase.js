@@ -1,7 +1,7 @@
 import firebase from "firebase";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCcPSKlYtpdzBoAC8soeSmIARMzVKzrf5I",
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
   authDomain: "challenge-4b2b2.firebaseapp.com",
   databaseURL: "https://challenge-4b2b2.firebaseio.com",
   projectId: "challenge-4b2b2",
